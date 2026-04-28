@@ -1,0 +1,216 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PS:LAB | 송파구 핵심 4개교 심층 분석 리포트</title>
+    <meta name="description" content="2028 대입 개편안 대비 보성고, 창덕여고, 오금고, 방산고 심층 분석 및 고교 선택 전략">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body { background-color: var(--color-bg-main); }
+        .report-header { padding: 10rem 5% 6rem; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); text-align: center; color: white; position: relative; overflow: hidden; }
+        .report-body { padding: 0 5% 6rem; margin-top: -4rem; position: relative; z-index: 10; }
+        .report-content { max-width: 900px; margin: 0 auto; background-color: #ffffff; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.08); padding: 4rem 5%; color: #333; font-size: 1.05rem; line-height: 1.8; border: 1px solid #e2e8f0; }
+        .report-content p.lead { font-size: 1.15rem; color: #1e293b; font-weight: 600; margin-bottom: 2rem; line-height: 1.6; word-break: keep-all; }
+        .report-content h2 { font-size: 1.8rem; color: #0f172a; margin-top: 4.5rem; margin-bottom: 1.5rem; padding-bottom: 0.8rem; border-bottom: 3px solid var(--color-accent); display: flex; align-items: center; gap: 12px; }
+        .report-content h3 { font-size: 1.25rem; color: var(--color-accent); margin-top: 2.5rem; margin-bottom: 1rem; position: relative; padding-left: 1rem; }
+        .report-content h3::before { content: ''; position: absolute; left: 0; top: 5px; bottom: 5px; width: 4px; background-color: var(--color-accent); border-radius: 4px; }
+        .report-content p { margin-bottom: 1.5rem; color: #334155; word-break: keep-all; }
+        .report-table-container { overflow-x: auto; margin: 3rem 0; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+        .report-table { width: 100%; border-collapse: collapse; background: #ffffff; overflow: hidden; }
+        .report-table th, .report-table td { padding: 1.5rem 1rem; border-bottom: 1px solid #e2e8f0; text-align: center; }
+        .report-table th { background-color: #0f172a; color: #ffffff; font-weight: 800; font-size: 0.95rem; white-space: nowrap; }
+        .report-table td { color: #475569; font-size: 0.95rem; line-height: 1.6; vertical-align: middle; }
+        .report-table td:first-child { font-weight: 700; color: #0f172a; text-align: left; background: #f8fafc; }
+        .report-table tr:hover td { background-color: #f1f5f9; }
+        .highlight-box { background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(37, 99, 235, 0.1) 100%); border: 1px solid rgba(37, 99, 235, 0.2); padding: 2.5rem; margin: 3rem 0; border-radius: 12px; position: relative; }
+        .school-icon-h2 { width: 40px; height: 40px; object-fit: contain; border-radius: 8px; background: #fff; padding: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">PS<span>:</span>LAB</a>
+            <ul class="nav-links">
+                <li><a href="songpa_index.html">Songpa 코어 홈</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="report-header">
+        <div class="container">
+            <span class="badge" style="background: transparent; border: 1px solid #475569; color: #94a3b8; border-radius: 0; padding: 0.4rem 1.2rem; font-weight: 600; margin-bottom: 2.5rem; display: inline-block; font-size: 0.85rem; letter-spacing: 1px;">PS:LAB 심층 입시 칼럼</span>
+            <h1 style="font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; line-height: 1.4; letter-spacing: -1.5px; color: #ffffff;">"2028 대입 개편, 내신의 판이 뒤집힌다"<br><span style="color: #60a5fa; font-weight: 700;">송파 지역 핵심 4개교 진학 유불리 해부</span></h1>
+            <p style="margin-top: 1.5rem; font-size: 1.1rem; color: #94a3b8; max-width: 650px; margin-left: auto; margin-right: auto; line-height: 1.75; word-break: keep-all;">고교 학점제와 5등급제 전환이 불러올 나비효과.<br>단순한 소문을 넘어 실전 데이터의 시선으로, 보성·창덕여·방산·오금고등학교의 내신 출제 경향과 진짜 학종 경쟁력을 낱낱이 파헤칩니다.</p>
+        </div>
+    </header>
+
+    <main class="report-body">
+        <div class="container report-content">
+            <p class="lead">
+                현행 대학 입시 제도의 고도화된 복잡성과 다가오는 <strong><span style="color: var(--color-accent);">2028학년도 대입 개편안</span></strong>의 전면적인 구조 변화 속에서, 예비 고1 학생과 학부모를 위한 전략적 고교 선택은 이제 입시의 성패를 가르는 <strong>가장 핵심적인 선제 조건</strong>이 되었습니다. 2028학년도 대입 개편안은 고교 내신 평가 방식을 기존 9등급제에서 <strong style="color: #3b82f6;">5등급제 상대평가(1등급 10%)</strong>로 완화하고, 대학수학능력시험에서 선택과목을 폐지하여 <strong style="color: #3b82f6;">공통 과목 체제로 전환</strong>하는 것을 골자로 합니다.
+            </p>
+            
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-left: 4px solid var(--color-accent); padding: 2rem; margin-bottom: 3rem; border-radius: 8px;">
+                <h4 style="color: #0f172a; margin-bottom: 1rem; font-size: 1.15rem; font-weight: 800;">💡 2028 대입 개편안 핵심 변화</h4>
+                <ul style="list-style-type: none; padding: 0;">
+                    <li style="margin-bottom: 0.8rem; position: relative; padding-left: 1.5rem; color: #475569; font-weight: 500; word-break: keep-all;"><span style="position: absolute; left: 0; color: #3b82f6;">✓</span>고교 내신 평가 방식 완화 : 기존 <strong style="color:#0f172a;">9등급제 &rarr; 5등급제 상대평가</strong> (1등급 10%)</li>
+                    <li style="position: relative; padding-left: 1.5rem; color: #475569; font-weight: 500; word-break: keep-all;"><span style="position: absolute; left: 0; color: #3b82f6;">✓</span>대학수학능력시험 개편 : 선택과목 폐지 및 <strong style="color:#0f172a;">문·이과 공통 과목 체제 전환</strong></li>
+                </ul>
+            </div>
+
+            <p style="margin-bottom: 4rem; padding-bottom: 2rem; border-bottom: 1px solid #e2e8f0; font-size: 1.05rem;">
+                이러한 거시적 변화는 개별 고등학교가 지닌 <strong>내신 산출의 유불리, 생기부 관리 역량, 수능 정시 대비 인프라의 가치</strong>를 완전히 재평가하게 만듭니다. 본 보고서는 송파구 방이동·오금동 학원가를 중심으로 압도적인 선호도를 지닌 핵심 4개교(<strong>보성·창덕여·오금·방산고</strong>)의 <strong>최근 3개년 대입 실적, 내신 출제 경향, 교육과정 편제</strong>를 입체적으로 분석하여 단순한 표면적 진학률 수치를 넘어선 본질적인 입시 경쟁력을 진단하고, 학생 개별 역량(인지적 성향, 심리적 내구성 등)에 최적화된 맞춤형 진학 로드맵을 도출합니다.
+            </p>
+
+            <!-- 1. 보성고 -->
+            <h2><img src="assets/boseong_logo.png" class="school-icon-h2" alt="보성고"> 1. 보성고등학교 (Boseong High School) : 전통의 사립 명문, 이과 최상위권의 각축장</h2>
+            <p>보성고등학교는 송파구 방이동에 위치한 역사 깊은 사립 남자 일반고등학교이다. 송파구 내에서 이과 및 의약학 계열 진학을 목표로 하는 최상위권 남학생들이 가장 먼저 고려하는 지망 학교로 굳건히 자리매김하고 있으며, 수시와 정시 모든 전형에서 전국 단위 자율형 사립고등학교에 버금가는 압도적인 입시 실적을 창출해 내고 있다.</p>
+
+            <h3>1.1 최근 대입 실적 및 진단</h3>
+            <p>보성고등학교의 최근 입시 실적은 일반적인 공립 고등학교의 수준을 아득히 상회하며, 특히 최상위권 대학 진학률에서 매우 뚜렷한 강세를 나타낸다. 2023학년도 대입 실적을 상세히 살펴보면, 의학계열 6명, 서울대학교 8명, 연세대학교 14명, 고려대학교 22명, 서강대·성균관대·한양대 라인 34명, 카이스트 2명이라는 경이로운 성과를 기록하였다. 이 중 고려대 22명 합격은 수시 전형 실적이 상당수 포함되어 있음을 강력하게 시사하며, 반면 서울대 8명과 의학계열 6명은 재학생의 수시 성과에 이른바 'N수생(졸업생)'의 막강한 수능 정시 실적이 결합된 결과로 분석된다. 이는 사립고 특유의 체계적 진학지도(수시)와 남고 특유의 수학/과학 학력 기반(정시)이 만든 이중 구조이다.</p>
+
+            <h3>1.2 내신 출제 경향 및 난이도 (학업 스트레스: 최상)</h3>
+            <p>보성고의 내신 지필고사는 관내에서 가장 변별력이 극대화된 시험으로 평가받는다. 국어 과목은 모의고사 기출문제와 외부 지문을 대거 적극적으로 활용하여 수능형 비중이 절대적이다. 수학 과목은 보성고 입시 경쟁력의 척추이자 예비 고1에게 좌절감을 안겨주는 주범으로, 평가원 모의고사의 킬러/준킬러 문항을 고도로 변형하여 출제해 극도의 난이도를 자랑한다. 1등급 컷이 70점대 후반이나 80점 초반에서 잦게 뜬다. 영어 과목 역시 어휘 수준이 높고 변형이 심하며 엄격한 서술형 영작 문제가 출제된다. 기형적으로 높은 지필고사 난이도로 인해 최상위권 경쟁에서는 수행평가 1~2점 감점이 치명타로 작용한다.</p>
+
+            <h3>1.3 생기부 관리 경쟁력 및 교육과정 편제 (이과 극집중)</h3>
+            <p>보성고 교사진은 사립 고등학교의 강점인 오랜 근속 연수를 바탕으로 서울 주요 대학의 학종 평가 트렌드를 단단히 꿰뚫고 있다. 압도적인 이과 중심 학교답게 과학, 수학, 정보통신(IT), 인공지능 관련 융합 프로그램이 대단히 활성화되어 있으며 심화학습 보고서가 세별능력특기사항(세특)에 깊이 녹아든다. 매년 전교생의 70% 이상이 이과 트랙을 밟으므로, 물리학II 등 과학탐구 II과목 개설 및 수강 인원 확보에서 막대한 이점을 갖는다. 그러나 반대로 문과 학생의 비율이 현저히 낮아 사탐 개설 다양성이 떨어지며, 내신 산출 시 기형적 수리력을 지닌 이과 최상위권과의 직접 경쟁으로 공통 수학 내신 확보에서 구조적 불리함을 지닌다.</p>
+
+            <h3>1.4 학교 면학 분위기 및 최근 선호도</h3>
+            <p>남학교 특유의 털털하고 역동적인 분위기 속에서도, 학업에 있어서만큼은 매우 진지하고 피 말리는 경쟁이 펼쳐진다. 최상위 이과반에서 서로 자극받고 시너지를 내는 긍정적 동료 효과(Peer Effect)가 강력히 작용한다. 특히 2028학년도 대입 개편안(내신 5등급제) 도입 시, 보성고처럼 모의고사는 뛰어나지만 내신 따기는 지독했던 학교의 가장 큰 약점이 사라지게 된다. 상위 10% 안에만 들면 1등급을 쟁취할 수 있으므로 강동·송파 선호도는 대폭 상승할 자명한 사실이다.</p>
+
+            <!-- 2. 창덕여고 -->
+            <h2><img src="assets/changdeok_logo.jpeg" class="school-icon-h2" alt="창덕여고"> 2. 창덕여자고등학교 (Changdeok Girls' High) : 정교함의 극치, 학생부 완벽주의</h2>
+            <p>창덕여자고등학교는 방이동에 위치한 공립 여자 일반고등학교로, 여자 고등학교 특유의 섬세함과 학업에 대한 치열함이 송파구 내에서 가장 극대화된 명문이다. 최상위권 여학생들이 빽빽이 밀집해 한 치의 실수도 용납되지 않는 무결점 경쟁을 펼치며, 학생들 사이에서는 일명 '내신 지옥'이라 불릴 정도로 엄격한 학업 분위기가 유지된다.</p>
+
+            <h3>2.1 최근 대입 실적 및 진단 (수시 최적화)</h3>
+            <p>창덕여고는 철저히 타이트한 수시(학종 및 교과) 최적화 학교이다. 매년 서울대 합격자 2~4명, 연고대 합격자를 안정적으로 배출할 뿐만 아니라, 이화여대, 숙명여대 등 상위권 여대 및 중경외시 합격률이 막강하다. 특히 1등급을 놓친 3~4등급대 학생들조차 꼼꼼하고 밀도 높은 생기부 기록을 바탕으로 학종에서 대학 간판 역전을 이뤄내는 일화가 강력하다. 반대로 치열한 수행평가 압박으로 수능 학습의 여력이 소진돼 최저를 못 맞추거나 아예 수시를 포기하는 정시생의 성공 사례는 남고에 비해 확실히 부족하다.</p>
+
+            <h3>2.2 내신 및 출제 경향 (학업 스트레스 지수: 최상)</h3>
+            <p>지필고사는 '완벽한 암기'와 '실수 제로'라는 가혹한 압박을 요한다. 국/영 과목의 방대한 교과 내외 범위의 디테일을 끝도 없이 파고들고, 특히 영어는 서술형 감점을 막기 위해 지문을 체화/암기해야 타임어택 내 통과가 가능하다. 그러나 진짜 스트레스의 폭탄은 '수행평가'이다. 방대한 양의 보고서, 에세이 등이 과목마다 쏟아지고 대학교 학점 못지않은 엄격한 기준이 적용된다. 지필 100점을 맞아도 제출 기한 1초를 어겨 0.5점을 서술형 감점당해 최종 등급이 하락하는 비참한 현실 경쟁이 눈앞에 펼쳐진다.</p>
+            
+            <h3>2.3 생기부 경쟁력 및 교육과정 특성 (문과/화생 친화)</h3>
+            <p>학교 사활을 수시에 건 만큼 생기부 기록의 양적 풍부함과 질적 깊이는 공립고를 통틀어 최고 수준이다. 인문, 사회과학, 기초 생명과학(바이오) 프로그램이 강세다. 공립임에도 교사들의 열정과 책임감이 수반되어, 스스로 주제 탐구를 가져가는 성실한 학생에게 무궁무진한 고퀄리티 문장을 담아준다. 자연계열은 화학과 생명에 쏠려 물리학 수강 위험성이 큰 대신 보건/의약 지망 및 문과 극상급 자원에게 심리적 안정감을 제공한다.</p>
+
+            <!-- 3. 오금고 -->
+            <h2><img src="assets/ogeum_logo.webp" class="school-icon-h2" alt="오금고"> 3. 오금고등학교 (Ogeum High School) : 전략적 유연성, 내신 쟁취의 요충지</h2>
+            <p>오금고등학교는 오금동에 위치한 남녀공학 공립 고등학교이다. 학업 경쟁 강도가 극도로 높은 하드코어 학교들에 비해 전반적인 경쟁 강도가 한 단계 낮게 형성되어 있다. 중학교 시절 전교 최상위권이 아니었더라도, 진학 후 전략적으로 수월하게 내신 등급 경쟁을 쟁취하여 주요 명문대 교과 우수자로 등극하는 이른바 '용의 머리, 우회 전략'의 요충지로 평가받는다.</p>
+
+            <h3>3.1 최근 대입 실적 및 진단 (용의 머리 전략)</h3>
+            <p>2023학년도 대입에서 약학대학, 한의대, 카이스트, 연세대, 고려대, 서강대 등 의미 깊고 영양가 높은 최상위 합격생을 성공적으로 배출하였다. 주요 합격 포트폴리오 볼륨은 보성이나 방산에 비해 작아 보일 수 있으나, 이는 극상위권 소수 학생에게 절대적으로 유리한 '교내 무풍지대 독식 생태계'를 완벽히 제공하고 있음을 증명한다. 수능 최저를 뚫어낼 학력 수준만 홀로 뒷받침한다면 내신 1점대를 안정적으로 싹쓸이해 학교장 추천 내신 전형으로 수시 골문을 타격하는 강력한 전략이 작동한다.</p>
+
+            <h3>3.2 내신 출제 경향 (학업 스트레스 지수: 중간)</h3>
+            <p>지필고사 난이도는 송파구 주요 일반고 중 가장 무난하고 평이하며 학생들의 멘탈 스트레스 또한 중간 이하 수준이다. 난해한 킬러 밭보다는 학교 교과서와 프린트를 충실히 소화하면 고득점을 확보하는 스탠다드 형태다. 단, 쉬운 난이도로 인해 상위 1%끼리는 단 1문제 어이없는 실수로 등급이 추락하는 '살얼음판 실수 방어전'이 열린다. 덜렁대지 않는 기본기와 검토의 집요함만이 1등급을 지키는 유일한 방어막이다.</p>
+            
+            <h3>3.3 생기부 경쟁력 및 다채로운 선택과목 풀</h3>
+            <p>교내 지원 시스템이나 자발적 심화 스터디 열풍은 명문 사립에 비해 다소 헐겁지만, 역으로 자신의 진로를 명확히 세우고 1학년부터 정규 수행과 발표에 적극적으로 달려드는 소수의 상위권에게는 매우 협조적인 맞춤형 세특이 쓰인다. 융합 트렌드(산업공학, 경영통계 등) 생기부 설계에 유지한 다채로운 사/과탐풀이 개설된다. 2028 개편(5등급제 완화) 시 다수에게 1등급이 쥐어지며 오금고 '내신 따기 쉬운 메리트'가 희석될 우려가 있어 타 수능 개인역량 개발이 더욱 요구된다.</p>
+
+            <!-- 4. 방산고 -->
+            <h2><img src="assets/bangsan_logo.svg" class="school-icon-h2" alt="방산고"> 4. 방산고등학교 (Bangsan High School) : 밸런스의 승리, 상승세의 명품 공학</h2>
+            <p>방산고등학교는 방이동 중심부에 위치한 남녀공학 공립 고교로, 최근 몇 년 사이 무서운 기세로 선호도가 치솟은 입지전적 학교이다. 깔끔한 시설과 진취적인 교내 분위기, 균형 잡힌 명문대 진학이 완벽한 시너지를 내며 공학 중 부동의 1지망을 내달리고 있다.</p>
+
+            <h3>4.1 최근 대입 실적 (성공적인 쌍방향 견인)</h3>
+            <p>수시와 정시의 '황금 밸런스'가 잡힌 이상적인 진학 라인업을 달성했다. 의과대학 3명, 서울대 3명, 카이스트, 파격적인 서강대 6명, 홍익대 7명의 합격 소식은 방산고가 극상위권 수능 실적 뿐 아니라, 2~3등급 허리 라인 학생들까지 논술전형과 모의 최저 준비로 밀착 서포트해 대학에 성공적으로 랜딩시키는 훌륭한 진학 구조가 완성되었음을 입증한다.</p>
+
+            <h3>4.2 내신 출제 경향 (학업 스트레스 지수: 상)</h3>
+            <p>신입생 퀄리티가 날로 뛰어오르면서 내신과 상위권 쟁탈전 평균이 매해 상승 중이다. 주요 과목의 출제 기조는 철저하게 '수능 구조적 평가'에 맞춰져 있어 고3 평가원 및 수능형 아이디어를 적극 차용해 비판적 사고력을 측정한다. 극악의 변태적 킬러 수준은 아니더라도 이미 내방/송파 지역의 신흥 강호다운 두터운 1~2등급의 벽을 세웠다. 수행평가 평균 역시 상향 평준화되어 1점의 감점도 치명적이다.</p>
+
+            <h3>4.3 교육과정 편제 특징 (이과 중심 하이브리드 공학)</h3>
+            <p>과거 여학생 친화형 기조에서 완벽히 '자연 및 이과 중심의 하이브리드 공학' 체제로 재편되었다. 과학탐구 인원 비중을 폭발적으로 늘려 내신 파이를 확보하면서도 문과를 위한 주요 사탐 과목 개설은 부작용 없이 보장된다. 특히 축제와 체육대회 같은 즐거운 여가 후에는 소름 돋게 진지한 열람실 분위기로 전환되는 최적의 학업 밸런스가 최고 강점이다.</p>
+
+            <!-- 5. 결론 -->
+            <h2 id="conclusion">5. 수석 컨설턴트 종합 분석 : 입시 프로파일링 및 전략적 매칭</h2>
+            
+            <div class="report-table-container">
+                <table class="report-table">
+                    <thead>
+                        <tr>
+                            <th>평가 지표 (단위: /100)</th>
+                            <th>보성고 (남고)</th>
+                            <th>창덕여고 (여고)</th>
+                            <th>방산고 (공학)</th>
+                            <th>오금고 (공학)</th>
+                            <th style="min-width: 280px;">지표 설명 및 컨설턴트 해석</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>내신 경쟁 치열 강도</strong></td>
+                            <td>95</td>
+                            <td>95</td>
+                            <td>80</td>
+                            <td>70</td>
+                            <td style="text-align: left; font-size: 0.9rem; line-height: 1.5;">양극단(초고난도 수학 보성 vs 지엽 암기 창덕) 최상 난이도. 방산은 수능형 점진적 상승, 오금은 실수 제로 필수.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>수시(학종) 비교과 역량</strong></td>
+                            <td>90</td>
+                            <td>85</td>
+                            <td>85</td>
+                            <td>70</td>
+                            <td style="text-align: left; font-size: 0.9rem; line-height: 1.5;">심화 트랙의 보성, 세밀한 기록의 창덕, 융합 트렌 방산. 오금은 상위 1등급의 전속 마크시 탁월함.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>수능(정시) 돌파 적합성</strong></td>
+                            <td>95</td>
+                            <td>70</td>
+                            <td>75</td>
+                            <td>65</td>
+                            <td style="text-align: left; font-size: 0.9rem; line-height: 1.5;">보성고는 막강한 N수생 DB 연계. 방산은 정시 역량 급등세, 창덕과 오금은 철저히 교내 내신으로 수능 대비를 놓칠 위험 큼.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>이과/수학 쏠림 및 과열도</strong></td>
+                            <td>95</td>
+                            <td>60</td>
+                            <td>75</td>
+                            <td>65</td>
+                            <td style="text-align: left; font-size: 0.9rem; line-height: 1.5;">확고한 보성, 트렌디 이과방산. 여고/바이오 생태계의 창덕, 문이과 반분 균형의 오금.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>학업 스트레스 소모 지수</strong></td>
+                            <td>95</td>
+                            <td>90</td>
+                            <td>75</td>
+                            <td>60</td>
+                            <td style="text-align: left; font-size: 0.9rem; line-height: 1.5;">수학 불안(보성), 수행 마감 압박(창덕) 번아웃 위험. 방산은 다채로운 행사로 환기, 오금은 압박감 최소.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="highlight-box">
+                <h4 style="color: var(--color-primary); font-size: 1.25rem; margin-bottom: 1.5rem;">🎯 예비 고1 : 학생 성향별 1:1 로드맵 매칭 결과</h4>
+                <ul style="list-style-type: none; margin-left: 0; padding-left: 0; color: #475569; line-height: 1.7;">
+                    <li style="margin-bottom: 1.5rem; background: #ffffff; padding: 1.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                        <strong style="color: #0f172a; font-size: 1.15rem; display: block; margin-bottom: 0.2rem;"><span style="color: #3b82f6;">◆</span> 보성고 추천 <span style="color:var(--color-text-muted); font-weight: normal; font-size: 1rem;">| 이과 최상위 하이 리스크-하이 리턴</span></strong>
+                        수학/과학 심화 선행(최소 고2 수준)이 체화되고 자기주도적 멘탈이 강철인 <strong>의대/공대 지망 남학생</strong>. 내신에서 한 번 미끄러져도 평가원 수능 훈련으로 멘탈을 극복하고 정시로 스카이를 뚫어낼 파이터형 기질에 부합.
+                    </li>
+                    <li style="margin-bottom: 1.5rem; background: #ffffff; padding: 1.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                        <strong style="color: #0f172a; font-size: 1.15rem; display: block; margin-bottom: 0.2rem;"><span style="color: #3b82f6;">◆</span> 창덕여고 추천 <span style="color:var(--color-text-muted); font-weight: normal; font-size: 1rem;">| 집요한 완벽주의, 수시 올인 전략</span></strong>
+                        살인적인 야간 내신 범위를 파고들 지독한 꼼꼼함과 수행평가를 결단코 놓치지 않을 마인드를 장착한 <strong>수시형 여학생</strong>. 2028년 10% 1등급 개편의 쾌조를 입는다면, 정량 점수 대비 간판 도약 효과가 압도적일 것임.
+                    </li>
+                    <li style="margin-bottom: 1.5rem; background: #ffffff; padding: 1.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                        <strong style="color: #0f172a; font-size: 1.15rem; display: block; margin-bottom: 0.2rem;"><span style="color: #3b82f6;">◆</span> 방산고 추천 <span style="color:var(--color-text-muted); font-weight: normal; font-size: 1rem;">| 리스크 헷지, 무결점 트렌드 올라운더</span></strong>
+                        친구, 행사와의 밸런스를 중시하며 학종과 수능 준비 쌍방향 끈을 절대 놓치지 않을 <strong>투트랙 전략러</strong>. 과도한 스트레스 없는 우수한 환경에서 입시 변화기에도 유연히 대처할 안정감 1티어 픽.
+                    </li>
+                    <li style="margin-bottom: 0; background: #ffffff; padding: 1.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                        <strong style="color: #0f172a; font-size: 1.15rem; display: block; margin-bottom: 0.2rem;"><span style="color: #3b82f6;">◆</span> 오금고 추천 <span style="color:var(--color-text-muted); font-weight: normal; font-size: 1rem;">| 용의 머리 승부사 전략 (지역 균형)</span></strong>
+                        중등 시절의 학습 완성보다는 고등 입학 후 내신 독식을 무기로 쟁탈전을 노리는 <strong>기본기 중심 기획자형</strong>. 자율적 수능 수양 능력이 보장될 수 있다면 내신 메리트로 상위 대학을 가장 손쉽게 타격 가능한 경로.
+                    </li>
+                </ul>
+            </div>
+            
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="songpa_index.html#contact" class="btn btn-primary" style="padding: 1.2rem 3rem; font-size: 1.1rem; border-radius: 8px;">우리 아이에게 맞는 고교 매칭, 무료로 진단받기</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <div class="footer-logo">PS<span>:</span>LAB</div>
+            <p class="footer-bottom">© 2026 PS:LAB Consulting. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

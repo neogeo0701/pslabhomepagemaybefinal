@@ -1,0 +1,358 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PS:LAB Executive Partners</title>
+    <!-- 기존 홈페이지와 동일한 폰트 (Pretendard 기반) -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    
+    <style>
+        :root {
+            /* PS:LAB 홈페이지의 오리지널 컬러 팔레트 (Trust Blue & Tech Startup) */
+            --color-primary: #111111; 
+            --color-primary-light: #333333;
+            --color-accent: #2563eb; 
+            --color-accent-hover: #1d4ed8;
+            
+            --color-bg-main: #f8fafc; 
+            --color-bg-light: #ffffff;
+            --color-bg-dark: #0f172a; 
+            
+            --color-text-main: #1e293b; 
+            --color-text-muted: #64748b; 
+            --color-text-light: #f1f5f9; 
+            
+            --border-radius-lg: 20px;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+            background-color: var(--color-bg-main);
+            color: #333;
+            -webkit-font-smoothing: antialiased;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1440px;
+            padding: 5rem 1.5rem;
+            box-sizing: border-box;
+        }
+
+        /* ------------------------ HEADER ------------------------ */
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--color-primary);
+            margin: 0 0 1rem 0;
+            letter-spacing: -0.03em;
+        }
+
+        .section-header p.subtitle {
+            font-size: 1.1rem;
+            color: var(--color-text-muted);
+            margin: 0;
+            font-weight: 500;
+        }
+
+        /* ------------------------ GRID & CARD ------------------------ */
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .partner-card {
+            background-color: var(--color-bg-light);
+            border-radius: var(--border-radius-lg);
+            padding: 2.5rem 1.5rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .partner-card:hover {
+            border-color: var(--color-accent);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(37, 99, 235, 0.1);
+        }
+
+        /* ------------------------ LOGO ------------------------ */
+        .univ-logo {
+            height: 48px;
+            width: auto;
+            object-fit: contain;
+            margin-bottom: 1.5rem;
+        }
+
+        /* ------------------------ PROFILE INFO ------------------------ */
+        .mentor-role {
+            color: var(--color-accent);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .mentor-name {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: #333;
+            margin: 0 0 1rem 0;
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+        }
+
+        .mentor-major {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--color-text-muted);
+        }
+
+        .focus-tag {
+            display: inline-block;
+            background-color: rgba(37, 99, 235, 0.08);
+            color: var(--color-accent);
+            padding: 0.4rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+
+        /* ------------------------ SECTIONS (DRI / AREAS) ------------------------ */
+        .section-box {
+            margin-bottom: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .section-box:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-heading {
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .dri-text {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        .tasks-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .tasks-list li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.75rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            line-height: 1.5;
+            color: var(--color-text-muted);
+            word-break: keep-all;
+        }
+
+        .tasks-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .tasks-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 1px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            color: var(--color-accent);
+        }
+
+        @media (max-width: 1024px) {
+            .partners-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 768px) {
+            .partners-grid { grid-template-columns: 1fr; }
+            .section-header h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="section-header">
+            <h2>TEAM PROFILE</h2>
+            <p class="subtitle">PS:LAB Partners</p>
+        </header>
+
+        <div class="partners-grid">
+
+            <!-- CEO 대표 멘토 -->
+            <div class="partner-card">
+                <img src="assets/khu.png" alt="경희대학교" class="univ-logo" onerror="this.style.display='none'">
+                <div class="mentor-role">CEO</div>
+                <h3 class="mentor-name">대표 멘토 <span class="mentor-major">이과대학</span></h3>
+                <div class="focus-tag">도시과학 · 행정학 · AI</div>
+
+                <div class="section-box">
+                    <div class="section-heading">Internal DRI [핵심 책임 영역]</div>
+                    <div class="dri-text">비전 기획 & 최전방 세일즈</div>
+                </div>
+
+                <div class="section-box">
+                    <div class="section-heading">3대 핵심 관리 영역</div>
+                    <ul class="tasks-list">
+                        <li>AI 기반 사업 로드맵(OS) 기획</li>
+                        <li>송파 도시/교육 생태계 마스터플랜 구축</li>
+                        <li>학부모 및 학원 최종 계약 클로징</li>
+                    </ul>
+                </div>
+                <a href="https://open.kakao.com/o/siqpqtli" target="_blank" style="margin-top: 1.5rem; display: block; text-align: center; background: rgba(37, 99, 235, 0.05); color: var(--color-accent); font-weight: 700; padding: 0.8rem; border-radius: 8px; font-size: 0.95rem; transition: all 0.2s; border: 1px solid rgba(37, 99, 235, 0.1); text-decoration: none;" onmouseover="this.style.background='var(--color-accent)'; this.style.color='white';" onmouseout="this.style.background='rgba(37, 99, 235, 0.05)'; this.style.color='var(--color-accent)';">지원 상담하기 &rarr;</a>
+            </div>
+
+            <!-- CFO 인문 B멘토 -->
+            <div class="partner-card">
+                <img src="assets/snu.png" alt="서울대학교" class="univ-logo" onerror="this.style.display='none'">
+                <div class="mentor-role">CFO</div>
+                <h3 class="mentor-name">인문 B멘토 <span class="mentor-major">사회과학대학</span></h3>
+                <div class="focus-tag">입시 통계 분석 · 프라이싱 기획</div>
+
+                <div class="section-box">
+                    <div class="section-heading">Internal DRI [핵심 책임 영역]</div>
+                    <div class="dri-text">합리적 가치 설계 &<br>로컬 교육 인프라 제휴</div>
+                </div>
+
+                <div class="section-box">
+                    <div class="section-heading">3대 핵심 관리 영역</div>
+                    <ul class="tasks-list">
+                        <li>컨설팅 프라이싱(단가) 정책 설정</li>
+                        <li>학부모 부담을 낮추는 지속가능한 프라이싱 연구</li>
+                        <li>송파구 로컬 학원들과 상생 파트너십 기획</li>
+                    </ul>
+                </div>
+                <a href="https://open.kakao.com/o/siqpqtli" target="_blank" style="margin-top: 1.5rem; display: block; text-align: center; background: rgba(37, 99, 235, 0.05); color: var(--color-accent); font-weight: 700; padding: 0.8rem; border-radius: 8px; font-size: 0.95rem; transition: all 0.2s; border: 1px solid rgba(37, 99, 235, 0.1); text-decoration: none;" onmouseover="this.style.background='var(--color-accent)'; this.style.color='white';" onmouseout="this.style.background='rgba(37, 99, 235, 0.05)'; this.style.color='var(--color-accent)';">제휴 상담하기 &rarr;</a>
+            </div>
+
+            <!-- COO 인문 C멘토 -->
+            <div class="partner-card">
+                <img src="assets/ku.png" alt="고려대학교" class="univ-logo" onerror="this.style.display='none'">
+                <div class="mentor-role">COO</div>
+                <h3 class="mentor-name">인문 C멘토 <span class="mentor-major">경영대학</span></h3>
+                <div class="focus-tag">조직 운영 · 마케팅 전략</div>
+
+                <div class="section-box">
+                    <div class="section-heading">Internal DRI [핵심 책임 영역]</div>
+                    <div class="dri-text">조직 운영(HR) & 퀄리티 컨트롤</div>
+                </div>
+
+                <div class="section-box">
+                    <div class="section-heading">3대 핵심 관리 영역</div>
+                    <ul class="tasks-list">
+                        <li>알룸나이 멘토 채용 및 리텐션 관리</li>
+                        <li>컨설팅 매뉴얼화 및 최종 품질 검수(QC)</li>
+                        <li>바이럴 및 학부모 CS 전담</li>
+                    </ul>
+                </div>
+                <a href="https://open.kakao.com/o/siqpqtli" target="_blank" style="margin-top: 1.5rem; display: block; text-align: center; background: rgba(37, 99, 235, 0.05); color: var(--color-accent); font-weight: 700; padding: 0.8rem; border-radius: 8px; font-size: 0.95rem; transition: all 0.2s; border: 1px solid rgba(37, 99, 235, 0.1); text-decoration: none;" onmouseover="this.style.background='var(--color-accent)'; this.style.color='white';" onmouseout="this.style.background='rgba(37, 99, 235, 0.05)'; this.style.color='var(--color-accent)';">서비스 문의하기 &rarr;</a>
+            </div>
+
+            <!-- CTO 자연 D멘토 -->
+            <div class="partner-card">
+                <img src="assets/hyu.png" alt="한양대학교" class="univ-logo" onerror="this.style.display='none'">
+                <div class="mentor-role">CTO</div>
+                <h3 class="mentor-name">자연 D멘토 <span class="mentor-major">공과대학</span></h3>
+                <div class="focus-tag">건설환경공학 · 도시과학 · AI</div>
+
+                <div class="section-box">
+                    <div class="section-heading">Internal DRI [핵심 책임 영역]</div>
+                    <div class="dri-text">공간 데이터 & IT 솔루션 구현</div>
+                </div>
+
+                <div class="section-box">
+                    <div class="section-heading">3대 핵심 관리 영역</div>
+                    <ul class="tasks-list">
+                        <li>송파구 학군/입지 전용 GIS 지도 개발</li>
+                        <li>학부모 제공용 디지털 리포트 구조 설계</li>
+                        <li>사내 데이터 수집 및 렌더링 자동화 연구</li>
+                    </ul>
+                </div>
+                <a href="https://open.kakao.com/o/siqpqtli" target="_blank" style="margin-top: 1.5rem; display: block; text-align: center; background: rgba(37, 99, 235, 0.05); color: var(--color-accent); font-weight: 700; padding: 0.8rem; border-radius: 8px; font-size: 0.95rem; transition: all 0.2s; border: 1px solid rgba(37, 99, 235, 0.1); text-decoration: none;" onmouseover="this.style.background='var(--color-accent)'; this.style.color='white';" onmouseout="this.style.background='rgba(37, 99, 235, 0.05)'; this.style.color='var(--color-accent)';">IT 파트너십 상의하기 &rarr;</a>
+            </div>
+
+        </div>
+        
+        <!-- 하단 메인 복귀 버튼 -->
+        <div style="text-align: center; margin-top: 4rem;">
+            <a href="index.html" 
+               style="display: inline-block; padding: 1rem 2.5rem; background-color: var(--color-bg-light); color: var(--color-primary); border: 1px solid #e2e8f0; text-decoration: none; border-radius: 50px; font-size: 1.05rem; font-weight: 700; transition: all 0.3s ease; box-shadow: 0 4px 6px rgba(0,0,0,0.02);"
+               onmouseover="this.style.backgroundColor='#f1f5f9';"
+               onmouseout="this.style.backgroundColor='var(--color-bg-light)';">
+                &larr; 메인 홈페이지로 돌아가기
+            </a>
+        </div>
+    </div>
+    
+    <!-- Scroll To Top Button -->
+    <div id="scrollToTop" class="scroll-to-top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div>
+    <script>
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                scrollToTopBtn.style.opacity = '1';
+                scrollToTopBtn.style.pointerEvents = 'auto';
+                scrollToTopBtn.style.transform = 'translateY(0)';
+            } else {
+                scrollToTopBtn.style.opacity = '0';
+                scrollToTopBtn.style.pointerEvents = 'none';
+            }
+        });
+        scrollToTopBtn.addEventListener('mouseover', () => {
+            scrollToTopBtn.style.background = '#ffffff';
+            scrollToTopBtn.style.transform = 'translateY(-6px)';
+            scrollToTopBtn.style.color = 'var(--color-accent-hover)';
+            scrollToTopBtn.style.boxShadow = '0 15px 35px rgba(37, 99, 235, 0.15)';
+            scrollToTopBtn.style.borderColor = 'rgba(37, 99, 235, 0.2)';
+        });
+        scrollToTopBtn.addEventListener('mouseout', () => {
+            scrollToTopBtn.style.background = 'rgba(255, 255, 255, 0.85)';
+            scrollToTopBtn.style.transform = 'translateY(0)';
+            scrollToTopBtn.style.color = 'var(--color-accent)';
+            scrollToTopBtn.style.boxShadow = '0 10px 25px rgba(0,0,0,0.06)';
+            scrollToTopBtn.style.borderColor = 'rgba(0, 0, 0, 0.08)';
+        });
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/logo_true_alpha.png">
+    <title>PS:LAB | 자주 묻는 질문 (FAQ)</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .faq-category { margin-top: 3.5rem; margin-bottom: 1.5rem; border-bottom: 2px solid var(--color-border); padding-bottom: 0.5rem; }
+        .faq-category h3 { color: var(--color-primary); font-size: 1.5rem; font-weight: 800; margin: 0; }
+        .faq-page-section { padding: 8rem 5% 5rem; min-height: 80vh; background-color: var(--color-bg-main); }
+        .faq-card { background: white; border: 1px solid var(--color-border); border-radius: 12px; margin-bottom: 1rem; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); }
+        .faq-question { padding: 1.5rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 1.1rem; color: #333; background: #fff; transition: background 0.3s; margin: 0; }
+        .faq-question:hover { background: #f8fafc; }
+        .faq-answer { padding: 0 1.5rem; max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; color: var(--color-text-muted); line-height: 1.7; }
+        .faq-answer.active { padding: 1rem 1.5rem 1.5rem; max-height: 1000px; border-top: 1px solid var(--color-border); opacity: 1; }
+        .faq-icon { transition: transform 0.3s; font-size: 1.2rem; color: var(--color-accent); }
+        .faq-card.open .faq-icon { transform: rotate(45deg); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+<div class="top-announcement-bar" style="background-color: rgba(255,255,255,0.8); backdrop-filter: blur(5px); color: var(--color-text-muted); text-align: center; padding: 8px 15px; font-size: 0.8rem; font-weight: 500; letter-spacing: -0.3px; z-index: 1000; position: relative; border-bottom: 1px solid rgba(0,0,0,0.05);">
+      <div style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;">
+          <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: var(--color-accent); animation: pulse 2s infinite;"></span>
+          <span>현재 정부 부처 및 주요 대학 유망 창업 프로그램 심사 진행 중</span>
+      </div>
+  </div>
+
+    
+        <div class="nav-container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="index.html" class="logo" style="white-space: nowrap;">PS<span>:</span>LAB</a>
+            <ul class="nav-links" style="margin: 0 auto; gap: 2rem;">
+                <li style="white-space: nowrap;"><a href="songpa_index.html" style="color: var(--color-accent); font-weight: 700;">SONGPA</a></li>
+                <li style="white-space: nowrap;"><a href="index.html#about">팀 프로필</a></li>
+                <li style="white-space: nowrap;"><a href="index.html#process">프로세스</a></li>
+                <li style="white-space: nowrap;"><a href="index.html#programs">플랜/가격</a></li>
+                <li style="white-space: nowrap;"><a href="faq.html">FAQ</a></li>
+                <li style="white-space: nowrap;"><a href="b2b_partnership_proposal.html">학원 제휴</a></li>
+            </ul>
+            <div class="nav-cta" style="flex-shrink: 0;">
+                <a href="index.html#contact" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.85rem; border-radius: 8px; font-weight: 700; box-shadow: 0 4px 10px rgba(37,99,235,0.2);">1차 무료 분석 받아보기</a>
+            </div>
+            
+        </div>
+    </nav>
+
+    <main class="faq-page-section">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="badge">FAQ</span>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">자주 묻는 질문</h2>
+                <p style="color: var(--color-text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">PS:LAB 서비스에 대해 가장 많이 궁금해하시는 내용을 정리했습니다.</p>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                
+                <div class="faq-category">
+                    <h3>1. 서비스 가치 및 차별화 (Why PS:LAB?)</h3>
+                </div>
+                
+                <div class="faq-card">
+                    <h4 class="faq-question" onclick="toggleFaq(this)">기존 입시 컨설팅과 PS:LAB의 가장 큰 차이는 무엇인가요? <span class="faq-icon">+</span></h4>
+                    <div class="faq-answer">단순한 경험칙에 의존하지 않습니다. PS:LAB은 자체적인 데이터 분석 시스템과 명문대 멘토진의 실시간 입시 로직을 결합하여, 가장 최신의 입시 경향을 반영한 '데이터 기반 리포트'를 제공합니다. 또한, 일회성 상담에 그치지 않고 지속적인 피드백 루프를 통해 학생의 실질적인 성장을 이끕니다.</div>
+                </div>
+
+                <div class="faq-card">
+                    <h4 class="faq-question" onclick="toggleFaq(this)">어떤 학생에게 PS:LAB 컨설팅이 가장 필요한가요? <span class="faq-icon">+</span></h4>
+                    <div class="faq-answer">자신의 생기부가 어떤 방향성을 향하고 있는지 모르는 학생, 열심히 활동은 하지만 '스토리'로 엮어내지 못하는 학생, 그리고 목표 대학에 맞는 최적화된 전략이 필요한 고1~고3 학생 모두에게 필요합니다. 특히, 방이동 코어 학군의 특성을 누구보다 잘 아는 멘토들이 지역적 특성에 맞춘 최상위권 진입 전략을 제공합니다.</div>
+                </div>
+
+                <div class="faq-category">
+                    <h3>2. 컨설팅 진행 과정 (Process)</h3>
+                </div>
+
+                <div class="faq-card">
+                    <h4 class="faq-question" onclick="toggleFaq(this)">상담부터 결과물(리포트) 수령까지 얼마나 걸리나요? <span class="faq-icon">+</span></h4>
+                    <div class="faq-answer">결제 및 필수 자료(생기부 등) 제출이 완료된 시점부터 스탠다드 플랜은 영업일 기준 5~7일, 디렉터 플랜은 7~10일 내에 심층 분석 리포트가 발송됩니다. 이후 리포트를 바탕으로 한 화상/대면 컨설팅 일정이 조율됩니다.</div>
+                </div>
+
+                <div class="faq-card">
+                    <h4 class="faq-question" onclick="toggleFaq(this)">상담은 어떻게 진행되나요? <span class="faq-icon">+</span></h4>
+                    <div class="faq-answer">상담은 기본적으로 Google Meet를 활용한 1:1 온라인 화상 미팅으로 진행됩니다. 학생과 학부모님이 모두 참석하시는 것을 권장하며, 배정된 전담 멘토가 리포트를 화면에 공유하며 심층적인 브리핑과 질의응답을 진행합니다.</div>
+                </div>
+
+                <div class="faq-category">
+                    <h3>3. 비용 및 결제 (Pricing & Payment)</h3>
+                </div>
+
+                <div class="faq-card">
+                    <h4 class="faq-question" onclick="toggleFaq(this)">결제는 어떻게 하나요? <span class="faq-icon">+</span></h4>
+                    <div class="faq-answer">현재 계좌이체를 통한 결제만 지원하고 있습니다. 향후 카드 결제 시스템을 도입할 예정입니다. 현금영수증 발행을 원하시는 경우 결제 시 요청해 주시면 발급해 드립니다.</div>
+                </div>
+
+                <div class="faq-card">
+                    <h4 class="faq-question" onclick="toggleFaq(this)">컨설팅 진행 중 환불이 가능한가요? <span class="faq-icon">+</span></h4>
+                    <div class="faq-answer">결제 후 분석 작업이 시작되기 전(보통 결제 후 24시간 이내)에는 100% 환불이 가능합니다. 하지만 맞춤형 분석 작업이 본격적으로 시작된 이후에는 환불이 불가한 점 양해 부탁드립니다. 상세한 환불 규정은 이용 약관을 참고해 주세요.</div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo" style="display: flex; align-items: center; gap: 10px;">
+                <img src="assets/logo_true_alpha.png" alt="PS:LAB Logo" style="height: 30px; width: 30px; min-width: 30px; flex-shrink: 0; object-fit: contain; filter: invert(100%) grayscale(100%) brightness(200%);  opacity: 0.9;" onerror="this.onerror=null; this.alt='로고 오류';">
+                PS<span>:</span>LAB
+            </div>
+            <div>모든 학생의 노력이 결실을 맺을 수 있도록, 정확한 입시를 제안합니다.</div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PS:LAB Analytics. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleFaq(element) {
+            const card = element.parentElement;
+            const answer = element.nextElementSibling;
+            const isOpen = card.classList.contains('open');
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-card').forEach(c => {
+                c.classList.remove('open');
+                c.querySelector('.faq-answer').classList.remove('active');
+            });
+            
+            if (!isOpen) {
+                card.classList.add('open');
+                answer.classList.add('active');
+            }
+        }
+    </script>
+<script src="script.js"></script>
+</body>
+</html>
